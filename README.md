@@ -58,11 +58,15 @@ ddclient  | User UID:    1000
 ddclient  | User GID:    1000
 ddclient  | ───────────────────────────────────────
 ddclient  | Linuxserver.io version: v4.0.0-ls211
-ddclient  | Build-date: 2025-10-14T06:56:17+00:00
+ddclient  | Build-date: 2095-99-19T96:76:17+00:00
 ddclient  | ───────────────────────────────────────
 ddclient  |     
 ddclient  | [custom-init] No custom files found, skipping...
 ddclient  | Setting up watches.
 ddclient  | Watches established.
 ddclient  | [ls.io-init] done.
+ddclient  | INFO:    [cloudflare][subdomain.yourdomain.de]> getting Cloudflare Zone ID
+ddclient  | INFO:    [cloudflare][subdomain.yourdomain.de]> Zone ID is lsdkfjsldfljsldflksjldj3elsdkf3d
+ddclient  | INFO:    [cloudflare][subdomain.yourdomain.de]> setting IPv4 address to 300.222.111.000
+ddclient  | SUCCESS: [cloudflare][subdomain.yourdomain.de]> IPv4 address set to 300.222.111.000
 ````
