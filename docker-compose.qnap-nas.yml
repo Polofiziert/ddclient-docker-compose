@@ -1,0 +1,11 @@
+services:
+  ddclient:
+    image: lscr.io/linuxserver/ddclient:latest
+    container_name: ddclient
+    environment:
+      - PUID=1002 # The UserID of your Qnap User, use ssh to get it
+      - PGID=100  # The GroupID of your Qnap Group, use ssh to get it 
+      - TZ=Etc/UTC
+    volumes:
+      - /share/Docker/ddclient/:/config #the base path to your config file on the nas : /config needs to be unchanged
+    restart: unless-stopped

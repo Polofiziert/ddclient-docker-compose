@@ -69,4 +69,18 @@ ddclient  | INFO:    [cloudflare][subdomain.yourdomain.de]> getting Cloudflare Z
 ddclient  | INFO:    [cloudflare][subdomain.yourdomain.de]> Zone ID is lsdkfjsldfljsldflksjldj3elsdkf3d
 ddclient  | INFO:    [cloudflare][subdomain.yourdomain.de]> setting IPv4 address to 300.222.111.000
 ddclient  | SUCCESS: [cloudflare][subdomain.yourdomain.de]> IPv4 address set to 300.222.111.000
-````
+```
+# Qnap Nas
+### Qnap needs to be special, because ofcourse it needs to be
+
+If you, like me are the prey of the shiny exterior of these maschines, and realized to late that the software is pure shit and nothing works on it. than this is the part for you.
+
+https://youtu.be/q-tKfBoI7m0?si=t4EYyo8SCej0051K
+
+use the ```docker-compose.qnap-nas.yml``` and modify the PUID and GUID to the one of your docker user, its shit but if you dont do it the container user will have no right in its own container and cant start the ddclient.
+
+I hate qnap.
+
+
+
+
